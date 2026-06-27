@@ -1,0 +1,6 @@
+,scenario,description,mean_cooling_C,max_cooling_C,hot_pixels_mitigated,pct_mitigated,cost_per_km2_INR,roi_C_per_MINR
+1,combined,Cool roofs + greening + water bodies combined,1.087,3.49,472,12.9,6500000,0.1672
+2,permeable_pavements,Replace impervious surfaces with permeable paving,1.054,2.965,485,13.3,3200000,0.3293
+3,urban_greening,Plant trees / green corridors → NDVI +0.15,0.9,2.465,377,10.3,2500000,0.3601
+4,water_bodies,Restore/create water bodies → NDWI +0.10,0.739,2.514,312,8.5,4000000,0.1847
+5,cool_roofs,Increase roof albedo to 0.7 (white/reflective coating),0.225,1.231,128,3.5,1200000,0.1874

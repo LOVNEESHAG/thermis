@@ -1,0 +1,14 @@
+{
+  "city": "Delhi",
+  "pixels_analysed": 5000,
+  "xgb_metrics": {
+    "R2": 0.9555,
+    "RMSE": 0.8395,
+    "MAE": 0.6607
+  },
+  "mean_LST_C": 42.54,
+  "hotspot_pct": 72.6,
+  "best_scenario": "combined",
+  "best_cooling_C": 1.087,
+  "runtime_s": 15.4
+}
